@@ -2,13 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { CAST, PRODUCT_PROP, DETAIL, detailOf, loadingJobs, backgroundJobs, FIRST_WAVE } from '../src/cast.js';
 import { PRODUCTS, RESIDENTS, CAT_ROSTER } from '../src/sim.js';
-import tourist from 'madness-engine/characters/tourist';
+import tourist from 'madness-classics/characters/tourist';
 
 test('every product on the shelf is an engine prop, and every resident is a person of their own', () => {
   for (const product of PRODUCTS) {
     assert.ok(PRODUCT_PROP[product.id], `${product.id} has no prop`);
     const def = CAST[`prop:${product.id}`];
-    assert.equal(typeof def.sculpt, 'function', `${product.id} is not a sculpted prop`);
+    assert.equal(typeof (def.sculpt ?? def.shape), 'function', `${product.id} is not a sculpted or made prop`);
   }
   const defs = new Set();
   for (const r of RESIDENTS) {

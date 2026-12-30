@@ -1,5 +1,5 @@
 import './style.css';
-import { createAudio } from 'madness-engine/audio';
+import { createAudio } from 'madness-classics/audio';
 import {
   PRODUCTS, PRODUCT_BY_ID, STAFF, CAT_ROSTER, PURCHASING_MANAGER, createGameState, money, productNow, activeFrameDelta,
   getStoreLevelProgress, getStoreLevel, TIERS, FIXTURES, FIXTURE_BY_ID, availableProducts, fixtureBlock, buyFixture, placeFixture, standingPieces, tierLevel, hirePurchasingManager, setAutomaticPurchasing,

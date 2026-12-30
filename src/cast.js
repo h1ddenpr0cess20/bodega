@@ -5,31 +5,31 @@
  * so a name means the same definition in both and a mesh baked in a worker can be
  * adopted on the page.
  */
-import { cloth, person } from 'madness-engine/characters/person';
-import { CAT_DEFS } from 'madness-engine/characters/cat';
+import { cloth, person } from 'madness-classics/characters/person';
+import { CAT_DEFS } from 'madness-classics/characters/cat';
 import { GROCERIES } from 'madness-engine/props/groceries';
-import gent from 'madness-engine/characters/gent';
-import vendor from 'madness-engine/characters/vendor';
-import purchasingSuit from 'madness-engine/characters/suit';
-import tourist from 'madness-engine/characters/tourist';
-import punk from 'madness-engine/characters/punk';
-import hippie from 'madness-engine/characters/hippie';
-import artist from 'madness-engine/characters/artist';
-import hipster from 'madness-engine/characters/hipster';
-import cabbie from 'madness-engine/characters/cabbie';
-import nonna from 'madness-engine/characters/nonna';
-import beerguy from 'madness-engine/characters/beerguy';
-import salaryman from 'madness-engine/characters/salaryman';
-import pizzaiolo from 'madness-engine/characters/pizzaiolo';
-import skater from 'madness-engine/characters/skater';
-import shopper from 'madness-engine/characters/shopper';
-import oldtimer from 'madness-engine/characters/oldtimer';
-import mailcarrier from 'madness-engine/characters/mailcarrier';
-import crossingguard from 'madness-engine/characters/crossingguard';
-import engineer from 'madness-engine/characters/engineer';
-import barista from 'madness-engine/characters/barista';
-import influencer from 'madness-engine/characters/influencer';
-import foreman from 'madness-engine/characters/foreman';
+import gent from 'madness-classics/characters/gent';
+import vendor from 'madness-classics/characters/vendor';
+import purchasingSuit from 'madness-classics/characters/suit';
+import tourist from 'madness-classics/characters/tourist';
+import punk from 'madness-classics/characters/punk';
+import hippie from 'madness-classics/characters/hippie';
+import artist from 'madness-classics/characters/artist';
+import hipster from 'madness-classics/characters/hipster';
+import cabbie from 'madness-classics/characters/cabbie';
+import nonna from 'madness-classics/characters/nonna';
+import beerguy from 'madness-classics/characters/beerguy';
+import salaryman from 'madness-classics/characters/salaryman';
+import pizzaiolo from 'madness-classics/characters/pizzaiolo';
+import skater from 'madness-classics/characters/skater';
+import shopper from 'madness-classics/characters/shopper';
+import oldtimer from 'madness-classics/characters/oldtimer';
+import mailcarrier from 'madness-classics/characters/mailcarrier';
+import crossingguard from 'madness-classics/characters/crossingguard';
+import engineer from 'madness-classics/characters/engineer';
+import barista from 'madness-classics/characters/barista';
+import influencer from 'madness-classics/characters/influencer';
+import foreman from 'madness-classics/characters/foreman';
 import { RESIDENTS, CAT_ROSTER } from './sim.js';
 
 const BASES = { tourist, punk, hippie, artist, hipster, cabbie, nonna, beerguy, salaryman, pizzaiolo, skater, shopper, oldtimer, mailcarrier, crossingguard, engineer, barista, influencer, foreman };
